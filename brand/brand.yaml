@@ -1,0 +1,48 @@
+# Brand manifest — LynxCraft
+# Depth: deep (foundation research 2026-12-03 via /start-here)
+brand:
+  name: LynxCraft
+  product: Lynx Kopilot
+  slug: lynx-craft
+  url: https://lynx-craft.com/sl/
+  url_en: https://lynx-craft.com/
+  created: 2026-12-03
+  updated: 2026-12-03
+  category: proptech / self-build & renovation copilot
+  depth: deep
+  markets: [Slovenia, Croatia, England]
+  languages_primary: [sl, en]
+  languages_secondary: [hr]
+  languages_frozen: [de, fr, pl, sr]
+  services:
+    - novogradnja / self-build (feasibility → architect → execution)
+    - prenova / renovation & extension feasibility module (€49 SI one-time; £79 UK one-time on EN renovation page)
+  entities:
+    - Lynxcraft d.o.o., Šmartinska 130, 1000 Ljubljana
+    - Lynxcraft Group Ltd, Covent Garden, London
+  contact:
+    email: info@lynx-craft.com
+    phone_si: "031-832-029"
+  team_public:
+    - Marko Hozjan (CEO)
+    - Črt Jaklič (Chief Architect)
+    - Lucy Kuhar (UK Country Manager)
+  awards_seen:
+    - Best digital innovation 2025 (Slovenia)
+    - UK PropTech Awards 2025 — Housing Delivery Innovation
+    - GZS gold innovation (cited 2026 on site)
+    - NVIDIA Inception
+
+files:
+  voice-profile.md: { updated: 2026-12-03, owner: brand-voice }
+  positioning.md: { updated: 2026-12-03, owner: positioning-angles }
+  audience.md: { updated: 2026-12-03, owner: audience-research }
+  voc.md: { updated: 2026-12-03, owner: audience-research }
+  competitors.md: { updated: 2026-12-03, owner: competitive-intel }
+  keyword-plan.md: { updated: 2026-12-03, owner: start-here }
+  preferences.md: { updated: 2026-12-03, owner: start-here }
+  stack.md: { updated: 2026-12-03, owner: start-here }
+  assets.md: { updated: 2026-12-03, owner: start-here }
+  learnings.md: { updated: 2026-12-03, owner: performance-review }
+
+campaigns: []

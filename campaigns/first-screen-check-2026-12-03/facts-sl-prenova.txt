@@ -1,0 +1,46 @@
+# Page facts: https://lynx-craft.com/sl/prenova/
+
+- final: 200 https://lynx-craft.com/sl/prenova/ (146 KB of HTML)
+- title: Prenova in prizidek hiše: ocena stroškov | LynxCraft
+- H1 (starts at word 39): Izvedite, koliko bo stala prenova, še preden porušite prvo steno
+- viewport meta: yes
+- visible words, menus left out: 882
+- opening words in reading order: SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Prijava ↗ SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Prijava ↗ Lynx Premium študija izvedljivosti prenove Izvedite, koliko bo stala prenova, še preden porušite prvo steno Lynx izhaja iz hiše, ki jo že imate. Spremembe narišete na tlorisu, Lynx pa pripravi oceno stroškov po postavkah s cenovnimi razponi in terminskim planom del. Zagotovite si zgodnji dostop ↗ 100-odstotna garancija vračila denarja Enkratno plačilo, z DDV. Prej Potem
+
+## Calling
+- NO tel: links in the HTML (check the rendered page; some sites add them with JavaScript)
+- distinct phone numbers in the text: 0 []
+
+## Promise and proof (word position of first mention; None = not in the HTML)
+- '€49': None
+- '49': 572
+- 'prenova': 43
+- 'prizidek': 251
+- 'strošk': 65
+- 'ocen': 64
+- 'vrnitev': None
+- 'reviews': None
+- 'stars': None
+- 'rating': None
+- 'licensed': None
+- 'insured': None
+- 'guarantee': None
+- 'years': None
+
+## Forms
+- 0 form(s); visible fields per form: []
+
+## Structured data (JSON-LD)
+- types: ['Brand', 'BreadcrumbList', 'DefinedRegion', 'ImageObject', 'ListItem', 'MonetaryAmount', 'Offer', 'OfferShippingDetails']
+- streetAddress: ['71-75 Shelton Street']
+- addressLocality: ['Ljubljana', 'London']
+
+## First images (weight from the server's Content-Length)
+- https://lynx-craft.com/assets/lynxcraft-logo-white.svg (word 0): 3 KB
+- https://lynx-craft.com/assets/lynx-x-motif.svg (word 34): 0 KB
+- https://lynx-craft.com/assets/renovation/cases/kitchen-after.webp (word 88): 117 KB
+- https://lynx-craft.com/assets/renovation/cases/kitchen-before.webp (word 88): 218 KB
+- https://lynx-craft.com/assets/renovation/cases/bathroom-after.webp (word 99): 110 KB
+
+## Widgets that can cover the first screen
+- none detected in the HTML

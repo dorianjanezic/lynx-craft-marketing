@@ -1,0 +1,45 @@
+# Page facts: https://lynx-craft.com/sl/novogradnja/
+
+- final: 200 https://lynx-craft.com/sl/novogradnja/ (165 KB of HTML)
+- title: Kopilot za gradnjo hiše: od parcele do ključev | LynxCraft
+- H1 (starts at word 36): Kopilot za gradnjo hiše
+- viewport meta: yes
+- visible words, menus left out: 786
+- opening words in reading order: SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Začnite tukaj ↗ SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Začnite tukaj ↗ Kopilot za gradnjo hiše Vaša sanjska hiša, načrtovana in zgrajena učinkovito. Začnite tukaj ↗ Samograditelji vodijo najbolj zahteven in drag projekt svojega življenja - na slepo. 80% projektov samogradnje preseže proračun za ~25 % 30% prek terminskega plana, zaradi pomanjkanja informacij. Moč profesionalnih nepremičninskih razvijalcev, prinešena samograditeljem. Učinkovitost : Profesionalni nepremičninski investitorji imajo projektno
+
+## Calling
+- NO tel: links in the HTML (check the rendered page; some sites add them with JavaScript)
+- distinct phone numbers in the text: 0 []
+
+## Promise and proof (word position of first mention; None = not in the HTML)
+- 'novogradnja': None
+- 'plot': None
+- 'ključ': 235
+- 'arhitekt': 172
+- 'strošk': 101
+- 'kopilot': 36
+- 'reviews': None
+- 'stars': None
+- 'rating': None
+- 'licensed': None
+- 'insured': None
+- 'guarantee': None
+- 'years': None
+
+## Forms
+- 0 form(s); visible fields per form: []
+
+## Structured data (JSON-LD)
+- types: ['Brand', 'BreadcrumbList', 'ImageObject', 'ListItem', 'Organization', 'PostalAddress', 'WebSite']
+- streetAddress: ['71-75 Shelton Street']
+- addressLocality: ['Ljubljana', 'London']
+
+## First images (weight from the server's Content-Length)
+- https://lynx-craft.com/assets/lynxcraft-logo-white.svg (word 0): 3 KB
+- https://lynx-craft.com/assets/awards/gzs-priznanje-2026.webp (word 36): 20 KB
+- https://lynx-craft.com/assets/lynx-x-motif.svg (word 127): 0 KB
+- https://lynx-craft.com/assets/lynx-x-motif.svg (word 170): 0 KB
+- https://lynx-craft.com/assets/lynx-x-motif.svg (word 205): 0 KB
+
+## Widgets that can cover the first screen
+- none detected in the HTML

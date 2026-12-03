@@ -1,0 +1,1227 @@
+{
+  "tool": "site-audit crawl_audit.py 1.0.0",
+  "generated_at": "2026-12-03T22:56:35+00:00",
+  "mode": "full",
+  "target": "https://lynx-craft.com/sl/",
+  "final_url": "https://lynx-craft.com/sl/",
+  "user_agent": "Mozilla/5.0 (compatible; BoringSiteAudit/1.0.0; technical SEO audit; +https://github.com/boringmarketer/boring-marketing-skills)",
+  "limits": {
+    "max_pages": 80,
+    "concurrency": 4,
+    "delay_s": 0.25,
+    "max_minutes": 8.0
+  },
+  "crawl": {
+    "pages_fetched": 80,
+    "html_pages": 80,
+    "indexable_pages": 80,
+    "key_pages": [
+      "https://lynx-craft.com/",
+      "https://lynx-craft.com/de/",
+      "https://lynx-craft.com/fr/",
+      "https://lynx-craft.com/hr/",
+      "https://lynx-craft.com/pl/",
+      "https://lynx-craft.com/sl/",
+      "https://lynx-craft.com/sl/kako-deluje/",
+      "https://lynx-craft.com/sl/novogradnja/",
+      "https://lynx-craft.com/sl/o-nas/",
+      "https://lynx-craft.com/sl/partnerji/",
+      "https://lynx-craft.com/sl/politika-zasebnosti/",
+      "https://lynx-craft.com/sl/prenova/",
+      "https://lynx-craft.com/sl/viri/",
+      "https://lynx-craft.com/sl/viri/product-update-vas-dom-ozivi-v-3d/",
+      "https://lynx-craft.com/sr/"
+    ],
+    "statuses": {
+      "200": 80
+    },
+    "depths": {
+      "0": 1,
+      "1": 16,
+      "2": 46,
+      "None": 17
+    },
+    "truncated": true,
+    "frontier_left": 303,
+    "skipped_by_robots": 0,
+    "link_checks": 150,
+    "requests": 259,
+    "duration_s": 66.6
+  },
+  "site": {
+    "robots": {
+      "url": "https://lynx-craft.com/robots.txt",
+      "status": 200,
+      "final_url": "https://lynx-craft.com/robots.txt",
+      "error": null,
+      "bytes": 68,
+      "state": "present",
+      "over_google_limit": false,
+      "sitemaps_declared": [
+        "https://lynx-craft.com/sitemap.xml"
+      ],
+      "groups": 1,
+      "invalid_lines": 0,
+      "content_signals": [],
+      "cloudflare_managed_block": false,
+      "text": "User-agent: *\nAllow: /\n\nSitemap: https://lynx-craft.com/sitemap.xml\n"
+    },
+    "start_url": "https://lynx-craft.com/sl/",
+    "final_url": "https://lynx-craft.com/sl/",
+    "server_hints": [
+      "Vercel"
+    ],
+    "sitemap": {
+      "state": "present",
+      "declared_in_robots": true,
+      "files": [
+        {
+          "url": "https://lynx-craft.com/sitemap.xml",
+          "status": 200,
+          "declared": true,
+          "error": null,
+          "kind": "urlset",
+          "url_count": 2020,
+          "lastmod_share": 1.0,
+          "errors": [],
+          "truncated_body": false
+        }
+      ],
+      "files_not_read": 0,
+      "url_count": 2020,
+      "urls_stored": 2020,
+      "truncated": false,
+      "lastmod_share": 1.0,
+      "future_lastmod": 0,
+      "other_host_urls": 0,
+      "http_urls_on_https": 0
+    },
+    "host_variants": [
+      {
+        "url": "http://lynx-craft.com/",
+        "status": 200,
+        "final_url": "https://lynx-craft.com/",
+        "hops": 1,
+        "reaches_main": true,
+        "error": null
+      },
+      {
+        "url": "https://lynx-craft.com/",
+        "status": 200,
+        "final_url": "https://lynx-craft.com/",
+        "hops": 0,
+        "reaches_main": true,
+        "error": null
+      },
+      {
+        "url": "http://www.lynx-craft.com/",
+        "status": 200,
+        "final_url": "https://lynx-craft.com/",
+        "hops": 2,
+        "reaches_main": true,
+        "error": null
+      },
+      {
+        "url": "https://www.lynx-craft.com/",
+        "status": 200,
+        "final_url": "https://lynx-craft.com/",
+        "hops": 1,
+        "reaches_main": true,
+        "error": null
+      }
+    ],
+    "soft_404": {
+      "status": 404,
+      "final_url": "https://lynx-craft.com/y39j3ep22p64-page-that-should-not-exist/",
+      "soft_404": false
+    },
+    "ai_files": {
+      "llms.txt": {
+        "state": "present",
+        "status": 200,
+        "has_h1": true,
+        "links": 7
+      },
+      "llms-full.txt": {
+        "state": "absent",
+        "status": 404
+      },
+      "ai.txt": {
+        "state": "absent",
+        "status": 404
+      }
+    },
+    "ai_crawlers": {
+      "Googlebot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "search-engine",
+        "vendor": "Google",
+        "blocking_costs": "Google Search, including AI Overviews and AI Mode, which draw on the same index."
+      },
+      "Bingbot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "search-engine",
+        "vendor": "Microsoft",
+        "blocking_costs": "Bing and the Copilot answers built on it."
+      },
+      "OAI-SearchBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "search",
+        "vendor": "OpenAI",
+        "blocking_costs": "Pages can't be shown as sources in ChatGPT search answers (OpenAI: they may still appear as navigational links)."
+      },
+      "ChatGPT-User": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "user-fetch",
+        "vendor": "OpenAI",
+        "blocking_costs": "ChatGPT can't open the page when a person asks it to. OpenAI says robots.txt may not apply to these user-initiated visits, so an edge block matters more than a robots rule."
+      },
+      "GPTBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "OpenAI",
+        "blocking_costs": "Content is left out of OpenAI model training. It does not remove the site from ChatGPT search."
+      },
+      "Claude-SearchBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "search",
+        "vendor": "Anthropic",
+        "blocking_costs": "Anthropic says blocking it may reduce the site's visibility and accuracy in Claude's search results."
+      },
+      "Claude-User": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "user-fetch",
+        "vendor": "Anthropic",
+        "blocking_costs": "Claude can't fetch the page when a person asks about it."
+      },
+      "ClaudeBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Anthropic",
+        "blocking_costs": "Content is left out of Anthropic model training. It does not stop Claude-SearchBot or Claude-User."
+      },
+      "PerplexityBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "search",
+        "vendor": "Perplexity",
+        "blocking_costs": "Pages can't be surfaced and linked in Perplexity's answers."
+      },
+      "Perplexity-User": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "user-fetch",
+        "vendor": "Perplexity",
+        "blocking_costs": "Perplexity can't fetch the page for a person's question. Perplexity says this fetcher generally ignores robots.txt, so only an edge block stops it."
+      },
+      "Google-Extended": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Google",
+        "blocking_costs": "Content is not used for Gemini training or for grounding in Gemini Apps. Google says it does not affect Google Search."
+      },
+      "Applebot-Extended": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Apple",
+        "blocking_costs": "Apple's control token for AI training; blocking it opts the site out of that use."
+      },
+      "CCBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Common Crawl",
+        "blocking_costs": "The site is left out of the Common Crawl dataset."
+      },
+      "meta-externalagent": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Meta",
+        "blocking_costs": "Meta's AI crawler can't read the site."
+      },
+      "Bytespider": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "ByteDance",
+        "blocking_costs": "ByteDance's crawler can't read the site."
+      },
+      "Amazonbot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "mixed",
+        "vendor": "Amazon",
+        "blocking_costs": "Amazon's crawler can't read the site."
+      },
+      "cohere-ai": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Cohere",
+        "blocking_costs": "Cohere's crawler token is opted out."
+      },
+      "AI2Bot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Allen Institute for AI",
+        "blocking_costs": "AI2's crawler can't read the site."
+      },
+      "Timpibot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Timpi",
+        "blocking_costs": "Timpi's crawler can't read the site."
+      },
+      "FacebookBot": {
+        "state": "allowed",
+        "named_group": false,
+        "follows": "*",
+        "root_rule": "Allow: /",
+        "blocked_examples": [],
+        "blocked_count": 0,
+        "sample_size": 81,
+        "disallowed_paths": [],
+        "role": "training",
+        "vendor": "Meta",
+        "blocking_costs": "This older Meta crawler can't read the site."
+      }
+    },
+    "edge_check": {
+      "url": "https://lynx-craft.com/sl/",
+      "browser": {
+        "status": 200,
+        "challenge": null,
+        "bytes": 102373,
+        "error": null
+      },
+      "bots": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "ChatGPT-User": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "GPTBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "Claude-SearchBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "Claude-User": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "Perplexity-User": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "CCBot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "meta-externalagent": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "Bytespider": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        },
+        "Amazonbot": {
+          "status": 200,
+          "verdict": "allowed",
+          "challenge": null,
+          "bytes": 102373,
+          "x_robots_tag": null,
+          "error": null
+        }
+      },
+      "verdict": "done"
+    },
+    "js_rendering": {
+      "shell_pages": 0,
+      "rendered_pages": 0
+    },
+    "content_signals": {
+      "articles": 9,
+      "with_visible_date": 2,
+      "with_machine_date": 8,
+      "median_age_days": 52,
+      "with_author": 8,
+      "median_stats_per_100_words": 0.2,
+      "with_quotations": 2,
+      "with_outside_sources": 9,
+      "with_question_headings": 1,
+      "with_answer_capsules": 0
+    }
+  },
+  "cwv": {
+    "source": null,
+    "pages": [
+      {
+        "url": "https://lynx-craft.com/sl/",
+        "error": "HTTP 429: Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+      }
+    ],
+    "notes": []
+  },
+  "findings": [
+    {
+      "id": "thin_content",
+      "category": "content",
+      "severity": "high",
+      "title": "Pages with little text",
+      "count": 10,
+      "key_pages_affected": 8,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/",
+          "detail": "69 words"
+        },
+        {
+          "url": "https://lynx-craft.com/",
+          "detail": "81 words"
+        },
+        {
+          "url": "https://lynx-craft.com/hr/",
+          "detail": "69 words"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/",
+        "https://lynx-craft.com/",
+        "https://lynx-craft.com/hr/",
+        "https://lynx-craft.com/pl/",
+        "https://lynx-craft.com/de/",
+        "https://lynx-craft.com/fr/",
+        "https://lynx-craft.com/sr/",
+        "https://lynx-craft.com/sl/o-nas/",
+        "https://lynx-craft.com/sl/viri/zmagovalka-lynx-natecaja-italijansko-moderna-vila/",
+        "https://lynx-craft.com/sl/viri/lynxcraft-je-zmagovalec-uk-proptech-awards-2025/"
+      ],
+      "observation": "10 indexable page(s) have under 300 words of main content, 2 of them the homepage or service, location or product pages.",
+      "fix": "Add what a customer needs to decide (what's included, prices or ranges, the area served, proof) or merge thin pages into stronger ones.",
+      "effort": "an hour per page",
+      "confidence": "observed",
+      "rank_score": 120.0
+    },
+    {
+      "id": "hreflang_issues",
+      "category": "international",
+      "severity": "medium",
+      "title": "hreflang errors",
+      "count": 4,
+      "key_pages_affected": 1,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/viri/",
+          "detail": "no x-default"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/viri/kako-zgraditi-hiso-nasveti-arhitektke/",
+          "detail": "no x-default"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/viri/lesena-hisa-od-odlocitve-do-doma-webinarji/",
+          "detail": "no x-default"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/",
+        "https://lynx-craft.com/sl/viri/lynx-podcast-004_pametna_arhitektura_danes_marko_jausovec/",
+        "https://lynx-craft.com/sl/viri/lesena-hisa-od-odlocitve-do-doma-webinarji/",
+        "https://lynx-craft.com/sl/viri/kako-zgraditi-hiso-nasveti-arhitektke/"
+      ],
+      "observation": "4 hreflang problem(s), for example https://lynx-craft.com/sl/viri/: no x-default.",
+      "fix": "Make every language version list all versions including itself, link back, and add x-default.",
+      "effort": "an hour or two",
+      "confidence": "observed",
+      "rank_score": 28.8
+    },
+    {
+      "id": "title_duplicate",
+      "category": "on-page",
+      "severity": "medium",
+      "title": "Duplicate titles",
+      "count": 5,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sr/biblioteka/",
+          "detail": "\"Biblioteka | LynxCraft\" on 3 pages"
+        },
+        {
+          "url": "https://lynx-craft.com/pl/biblioteka/",
+          "detail": "\"Biblioteka | LynxCraft\" on 3 pages"
+        },
+        {
+          "url": "https://lynx-craft.com/hr/biblioteka/",
+          "detail": "\"Biblioteka | LynxCraft\" on 3 pages"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/hr/biblioteka/",
+        "https://lynx-craft.com/pl/biblioteka/",
+        "https://lynx-craft.com/sr/biblioteka/",
+        "https://lynx-craft.com/hr/novogradnja/",
+        "https://lynx-craft.com/sr/gradnja-kuce/"
+      ],
+      "observation": "5 pages share 2 title(s); the most repeated is \"Biblioteka | LynxCraft\" on 3 pages.",
+      "fix": "Give each page its own title that says what is different about it.",
+      "effort": "minutes per page",
+      "confidence": "observed",
+      "rank_score": 20.4
+    },
+    {
+      "id": "title_length",
+      "category": "on-page",
+      "severity": "low",
+      "title": "Titles too long or too short",
+      "count": 26,
+      "key_pages_affected": 2,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/viri/",
+          "detail": "28 characters: \"Knji\u017enica vsebin | LynxCraft\""
+        },
+        {
+          "url": "https://lynx-craft.com/sl/o-nas/",
+          "detail": "17 characters: \"O nas | LynxCraft\""
+        },
+        {
+          "url": "https://lynx-craft.com/sr/biblioteka/",
+          "detail": "22 characters: \"Biblioteka | LynxCraft\""
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/lynxcraft-zlato-priznanje-gzs/",
+        "https://lynx-craft.com/pl/biblioteka/lucy-kuhar-country-manager-wielka-brytania/",
+        "https://lynx-craft.com/sl/viri/lynx-podcast-004_pametna_arhitektura_danes_marko_jausovec/",
+        "https://lynx-craft.com/sl/viri/prvi-projekt-z-lynx-platformo-uspesno-dokoncan/",
+        "https://lynx-craft.com/fr/comment-ca-marche/",
+        "https://lynx-craft.com/hr/kako-funkcionira/",
+        "https://lynx-craft.com/fr/partenaires/",
+        "https://lynx-craft.com/sl/viri/sejem-homebuilding-renovating-show-london/",
+        "https://lynx-craft.com/sl/viri/zmagovalka-lynx-natecaja-italijansko-moderna-vila/",
+        "https://lynx-craft.com/sl/viri/",
+        "https://lynx-craft.com/sl/o-nas/",
+        "https://lynx-craft.com/lokacijska-informacija/divaca/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/brezice/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/kobarid/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-ajdovscina/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-hrastnik/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-semic/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-vransko/",
+        "https://lynx-craft.com/geodet/duplek/",
+        "https://lynx-craft.com/geodet/radovljica/",
+        "https://lynx-craft.com/library/",
+        "https://lynx-craft.com/de/bibliothek/",
+        "https://lynx-craft.com/fr/bibliotheque/",
+        "https://lynx-craft.com/hr/biblioteka/",
+        "https://lynx-craft.com/pl/biblioteka/",
+        "https://lynx-craft.com/sr/biblioteka/"
+      ],
+      "observation": "9 title(s) run past 60 characters, where Google cuts them off in results; 17 title(s) are under 30 characters (for example \"Knji\u017enica vsebin | LynxCraft\").",
+      "fix": "Keep titles roughly 30 to 60 characters with the important words first.",
+      "effort": "minutes per page",
+      "confidence": "observed",
+      "rank_score": 10.9
+    },
+    {
+      "id": "images_missing_dimensions",
+      "category": "on-page",
+      "severity": "low",
+      "title": "Images without width and height",
+      "count": 14,
+      "key_pages_affected": 8,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/",
+          "detail": "7 of 13 images"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/kako-deluje/",
+          "detail": "9 of 19 images"
+        },
+        {
+          "url": "https://lynx-craft.com/",
+          "detail": "6 of 12 images"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/",
+        "https://lynx-craft.com/sl/kako-deluje/",
+        "https://lynx-craft.com/",
+        "https://lynx-craft.com/de/",
+        "https://lynx-craft.com/fr/",
+        "https://lynx-craft.com/hr/",
+        "https://lynx-craft.com/pl/",
+        "https://lynx-craft.com/sr/",
+        "https://lynx-craft.com/how-it-works/",
+        "https://lynx-craft.com/de/so-funktioniert-es/",
+        "https://lynx-craft.com/fr/comment-ca-marche/",
+        "https://lynx-craft.com/hr/kako-funkcionira/",
+        "https://lynx-craft.com/pl/jak-to-dziala/",
+        "https://lynx-craft.com/sr/kako-funkcionise/"
+      ],
+      "observation": "14 page(s) have images without width and height, which can make the layout jump while loading.",
+      "fix": "Set width and height (or CSS aspect-ratio) on images so the layout doesn't jump.",
+      "effort": "an hour",
+      "confidence": "observed",
+      "rank_score": 9.7
+    },
+    {
+      "id": "orphan_pages",
+      "category": "links",
+      "severity": "low",
+      "title": "Pages no other page links to",
+      "count": 17,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/lokacijska-informacija/divaca/"
+        },
+        {
+          "url": "https://lynx-craft.com/lokacijska-informacija/kungota/"
+        },
+        {
+          "url": "https://lynx-craft.com/lokacijska-informacija/polzela/"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/lokacijska-informacija/divaca/",
+        "https://lynx-craft.com/lokacijska-informacija/kungota/",
+        "https://lynx-craft.com/lokacijska-informacija/polzela/",
+        "https://lynx-craft.com/lokacijska-informacija/sveta-ana/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/brezice/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/kobarid/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/nova-gorica/",
+        "https://lynx-craft.com/gradbeno-dovoljenje/slovenska-bistrica/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-ajdovscina/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-hrastnik/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-miklavz-na-dravskem-polju/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-semic/",
+        "https://lynx-craft.com/arhitekti-po-kraju/arhitekt-vransko/",
+        "https://lynx-craft.com/geodet/duplek/",
+        "https://lynx-craft.com/geodet/loska-dolina/",
+        "https://lynx-craft.com/geodet/radovljica/",
+        "https://lynx-craft.com/geodet/trnovska-vas/"
+      ],
+      "observation": "17 page(s) in the sitemap had no link from any of the 80 pages crawled. The crawl stopped at its page limit, so some of these may be linked from pages it didn't reach.",
+      "fix": "Link each page from a relevant service, hub or menu page, or retire it if nobody needs it.",
+      "effort": "an hour",
+      "confidence": "partial",
+      "rank_score": 6.7
+    },
+    {
+      "id": "content_no_dates",
+      "category": "content",
+      "severity": "low",
+      "title": "Articles without a visible date",
+      "count": 7,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/library/"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/viri/kako-zgraditi-hiso-nasveti-arhitektke/"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/viri/lynxcraft-uk-london/"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/lynx-podcast-004_pametna_arhitektura_danes_marko_jausovec/",
+        "https://lynx-craft.com/sl/viri/prvi-projekt-z-lynx-platformo-uspesno-dokoncan/",
+        "https://lynx-craft.com/sl/viri/hotel-tulie-lesen-buticni-hotel-ob-soci/",
+        "https://lynx-craft.com/sl/viri/lesena-hisa-od-odlocitve-do-doma-webinarji/",
+        "https://lynx-craft.com/sl/viri/kako-zgraditi-hiso-nasveti-arhitektke/",
+        "https://lynx-craft.com/library/",
+        "https://lynx-craft.com/sl/viri/lynxcraft-uk-london/"
+      ],
+      "observation": "7 of 9 articles show no publish or updated date a reader can see.",
+      "fix": "Show 'Published' and 'Updated' dates near the headline and keep dateModified in the markup in step.",
+      "effort": "minutes per page",
+      "confidence": "observed",
+      "rank_score": 5.5
+    },
+    {
+      "id": "entity_inconsistent",
+      "category": "structured-data",
+      "severity": "low",
+      "title": "Business name or phone differs across pages",
+      "count": 1,
+      "key_pages_affected": 1,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/",
+          "detail": "business names in markup: lynxcraft; lynxcraft d.o.o."
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/"
+      ],
+      "observation": "The business is described inconsistently across pages: business names in markup: lynxcraft; lynxcraft d.o.o..",
+      "fix": "Use one spelling of the business name and one main phone number everywhere (call-tracking numbers excepted, if intended).",
+      "effort": "under an hour",
+      "confidence": "observed",
+      "rank_score": 4.5
+    },
+    {
+      "id": "content_no_answer_capsules",
+      "category": "content",
+      "severity": "low",
+      "title": "Questions without a short direct answer",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/viri/lesena-hisa-od-odlocitve-do-doma-webinarji/",
+          "detail": "4 question headings, 0 short answers"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/lesena-hisa-od-odlocitve-do-doma-webinarji/"
+      ],
+      "observation": "1 article(s) ask questions in their headings but never answer one in a short paragraph right under it.",
+      "fix": "Under each question heading, answer it in one to three plain sentences before going into detail.",
+      "effort": "minutes per page",
+      "confidence": "observed",
+      "rank_score": 3.0
+    },
+    {
+      "id": "content_no_author",
+      "category": "content",
+      "severity": "low",
+      "title": "Articles without an author",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/library/"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/library/"
+      ],
+      "observation": "1 of 9 articles name no author.",
+      "fix": "Name a real author with a short bio and link to their profile.",
+      "effort": "minutes per page",
+      "confidence": "observed",
+      "rank_score": 3.0
+    },
+    {
+      "id": "host_variants",
+      "category": "indexing",
+      "severity": "low",
+      "title": "Other versions of the domain don't redirect to the main one",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "http://www.lynx-craft.com/",
+          "detail": "2 hops"
+        }
+      ],
+      "urls": [
+        "http://www.lynx-craft.com/"
+      ],
+      "observation": "1 other address(es) reach the homepage through more than one redirect.",
+      "fix": "Pick one address (https, with or without www) and 301-redirect the other three versions to it in one hop.",
+      "effort": "under an hour",
+      "confidence": "observed",
+      "rank_score": 3.0
+    },
+    {
+      "id": "internal_links_to_redirects",
+      "category": "links",
+      "severity": "low",
+      "title": "Internal links point at redirecting URLs",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/tehnologija/",
+          "detail": "redirects to https://lynx-craft.com/sl/kako-deluje/; linked from 17 page(s)"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/tehnologija/"
+      ],
+      "observation": "Internal links point at 1 URL(s) that redirect (often http://, a missing slash or an old path).",
+      "fix": "Update internal links to the final URLs (fix the menu and footer first; they repeat on every page).",
+      "effort": "an hour",
+      "confidence": "observed",
+      "rank_score": 3.0
+    },
+    {
+      "id": "heading_structure",
+      "category": "on-page",
+      "severity": "info",
+      "title": "Empty or skipped headings",
+      "count": 11,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/viri/lynxcraft-zlato-priznanje-gzs/",
+          "detail": "empty heading"
+        },
+        {
+          "url": "https://lynx-craft.com/pl/biblioteka/lucy-kuhar-country-manager-wielka-brytania/",
+          "detail": "empty heading"
+        },
+        {
+          "url": "https://lynx-craft.com/sl/viri/lynxcraft-zacenja-poslovati-na-hrvaskem/",
+          "detail": "empty heading"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/lynxcraft-zlato-priznanje-gzs/",
+        "https://lynx-craft.com/pl/biblioteka/lucy-kuhar-country-manager-wielka-brytania/",
+        "https://lynx-craft.com/lokacijska-informacija/divaca/",
+        "https://lynx-craft.com/lokacijska-informacija/kungota/",
+        "https://lynx-craft.com/lokacijska-informacija/polzela/",
+        "https://lynx-craft.com/lokacijska-informacija/sveta-ana/",
+        "https://lynx-craft.com/sl/viri/lynxcraft-zacenja-poslovati-na-hrvaskem/",
+        "https://lynx-craft.com/sl/viri/lynx-prenova-in-prizidava/",
+        "https://lynx-craft.com/sl/viri/sejem-homebuilding-renovating-show-london/",
+        "https://lynx-craft.com/sl/viri/zmagovalka-lynx-natecaja-italijansko-moderna-vila/",
+        "https://lynx-craft.com/sl/viri/lucy-kuhar-vodja-za-veliko-britanijo/"
+      ],
+      "observation": "11 page(s) have empty headings or skip heading levels.",
+      "fix": "Remove empty heading tags and keep heading levels in order.",
+      "effort": "minutes",
+      "confidence": "observed",
+      "rank_score": 1.0
+    },
+    {
+      "id": "url_hygiene",
+      "category": "url",
+      "severity": "info",
+      "title": "Untidy URLs",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://lynx-craft.com/sl/viri/lynx-podcast-004_pametna_arhitektura_danes_marko_jausovec/",
+          "detail": "underscores"
+        }
+      ],
+      "urls": [
+        "https://lynx-craft.com/sl/viri/lynx-podcast-004_pametna_arhitektura_danes_marko_jausovec/"
+      ],
+      "observation": "1 indexable URL(s) use uppercase letters, underscores or run long.",
+      "fix": "Use lowercase, hyphenated, short URLs for new pages; don't rename old ones just for this.",
+      "effort": "none",
+      "confidence": "observed",
+      "rank_score": 0.5
+    }
+  ],
+  "checked_and_fine": [
+    {
+      "id": "homepage_unreachable",
+      "what": "homepage answered 200 with HTML"
+    },
+    {
+      "id": "not_https",
+      "what": "the site is served over HTTPS"
+    },
+    {
+      "id": "robots_unreachable",
+      "what": "robots.txt loads as plain text"
+    },
+    {
+      "id": "robots_blocks_google",
+      "what": "Googlebot may crawl the homepage"
+    },
+    {
+      "id": "robots_blocks_pages",
+      "what": "no linked or sitemap-listed page is blocked for Googlebot"
+    },
+    {
+      "id": "robots_blocks_resources",
+      "what": "CSS and JavaScript files are crawlable"
+    },
+    {
+      "id": "search_engine_blocked",
+      "what": "Bingbot may crawl the site"
+    },
+    {
+      "id": "ai_search_blocked",
+      "what": "OAI-SearchBot, Claude-SearchBot and PerplexityBot may crawl the site"
+    },
+    {
+      "id": "ai_user_fetch_blocked",
+      "what": "ChatGPT-User, Claude-User and Perplexity-User are not blocked in robots.txt"
+    },
+    {
+      "id": "ai_blocked_at_edge",
+      "what": "the homepage answered 12 AI crawler requests the same way it answered a browser"
+    },
+    {
+      "id": "llms_txt_missing",
+      "what": "llms.txt is present"
+    },
+    {
+      "id": "sitemap_missing",
+      "what": "sitemap parsed: 2020 URLs in 1 file(s)"
+    },
+    {
+      "id": "noindex_in_sitemap",
+      "what": "no noindex page among 229 sitemap URLs fetched"
+    },
+    {
+      "id": "sitemap_non_200",
+      "what": "all 229 sitemap URLs fetched returned 200"
+    },
+    {
+      "id": "sitemap_blocked_by_robots",
+      "what": "no sitemap URL is blocked by robots.txt"
+    },
+    {
+      "id": "noindex_key_pages",
+      "what": "no key page carries noindex"
+    },
+    {
+      "id": "canonical_conflict",
+      "what": "no page declares conflicting canonicals"
+    },
+    {
+      "id": "canonical_to_bad_target",
+      "what": "canonical targets that were checked return 200"
+    },
+    {
+      "id": "canonical_missing",
+      "what": "every indexable page declares a canonical"
+    },
+    {
+      "id": "soft_404",
+      "what": "a made-up address answered 404"
+    },
+    {
+      "id": "broken_internal_links",
+      "what": "213 internal link targets checked, none broken"
+    },
+    {
+      "id": "server_errors",
+      "what": "no server errors"
+    },
+    {
+      "id": "redirect_chains",
+      "what": "no multi-hop redirects among internal URLs"
+    },
+    {
+      "id": "js_rendered_content",
+      "what": "pages send their text in the HTML"
+    },
+    {
+      "id": "title_missing",
+      "what": "all 78 indexable pages have a title"
+    },
+    {
+      "id": "description_missing",
+      "what": "every indexable page has a meta description"
+    },
+    {
+      "id": "h1_missing",
+      "what": "every page with text has an H1"
+    },
+    {
+      "id": "viewport_missing",
+      "what": "every page sets a mobile viewport"
+    },
+    {
+      "id": "images_missing_alt",
+      "what": "images carry alt attributes"
+    },
+    {
+      "id": "anchor_text",
+      "what": "internal links have descriptive text"
+    },
+    {
+      "id": "duplicate_content",
+      "what": "no two indexable pages have identical main text"
+    },
+    {
+      "id": "near_duplicate_content",
+      "what": "no near-copy page pairs"
+    },
+    {
+      "id": "content_thin_evidence",
+      "what": "articles carry numbers, quotations or sources"
+    },
+    {
+      "id": "schema_parse_errors",
+      "what": "structured data parses"
+    },
+    {
+      "id": "org_schema_missing",
+      "what": "the homepage names the business in Organization or LocalBusiness markup"
+    },
+    {
+      "id": "mixed_content",
+      "what": "no http:// resources on https pages"
+    },
+    {
+      "id": "slow_server",
+      "what": "median server response 47 ms from where this audit ran"
+    },
+    {
+      "id": "social_tags_missing",
+      "what": "key pages carry Open Graph tags"
+    }
+  ],
+  "not_checked": [
+    {
+      "what": "136 internal link targets",
+      "why": "link-check budget of 150 requests used; most-linked targets were checked first"
+    },
+    {
+      "what": "Core Web Vitals",
+      "why": "Google's keyless quota was used up; set PAGESPEED_API_KEY (a free Google Cloud key) and re-run"
+    }
+  ],
+  "checks_run": [
+    "ai_blocked_at_edge",
+    "ai_search_blocked",
+    "ai_user_fetch_blocked",
+    "anchor_text",
+    "broken_internal_links",
+    "canonical_conflict",
+    "canonical_elsewhere",
+    "canonical_missing",
+    "canonical_to_bad_target",
+    "content_no_answer_capsules",
+    "content_no_author",
+    "content_no_dates",
+    "content_thin_evidence",
+    "deep_pages",
+    "description_missing",
+    "duplicate_content",
+    "entity_inconsistent",
+    "h1_missing",
+    "heading_structure",
+    "homepage_unreachable",
+    "host_variants",
+    "hreflang_issues",
+    "hsts_missing",
+    "images_missing_alt",
+    "images_missing_dimensions",
+    "internal_links_to_redirects",
+    "js_rendered_content",
+    "llms_txt_missing",
+    "mixed_content",
+    "near_duplicate_content",
+    "noindex_in_sitemap",
+    "noindex_key_pages",
+    "noindex_pages",
+    "not_https",
+    "org_schema_missing",
+    "orphan_pages",
+    "redirect_chains",
+    "robots_blocks_google",
+    "robots_blocks_pages",
+    "robots_blocks_resources",
+    "robots_unreachable",
+    "schema_parse_errors",
+    "search_engine_blocked",
+    "server_errors",
+    "sitemap_blocked_by_robots",
+    "sitemap_missing",
+    "sitemap_non_200",
+    "slow_server",
+    "social_tags_missing",
+    "soft_404",
+    "thin_content",
+    "title_duplicate",
+    "title_length",
+    "title_missing",
+    "url_hygiene",
+    "viewport_missing"
+  ],
+  "notes": []
+}

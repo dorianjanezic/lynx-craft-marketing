@@ -1,0 +1,45 @@
+# Page facts: https://lynx-craft.com/sl/
+
+- final: 200 https://lynx-craft.com/sl/ (99 KB of HTML)
+- title: Kopilot za gradnjo in prenovo hiše | LynxCraft
+- H1 (starts at word 107): Vaš kopilot za gradnjo, prenovo ali prizidek hiše
+- viewport meta: yes
+- visible words, menus left out: 232
+- opening words in reading order: SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Začnite tukaj ↗ SL English EN Deutsch DE Français FR Hrvatski HR Slovenščina SL Polski PL Srpski SR Začnite tukaj ↗ Kopilot za novogradnjo Gradim novo hišo → Od parcele do ključev: kaj lahko zgradite, koliko bo stalo ter arhitekti in izvajalci, ki bodo to naredili. Kopilot za prenovo in prizidek Prenavljam ali prizidavam → Spremembo vidite na tlorisu, dobite oceno stroškov po postavkah, terminski plan in preverbo dovoljenja, še preden se odločite. Niste prepričani?
+
+## Calling
+- NO tel: links in the HTML (check the rendered page; some sites add them with JavaScript)
+- distinct phone numbers in the text: 0 []
+
+## Promise and proof (word position of first mention; None = not in the HTML)
+- 'prenova': 106
+- 'novogradnja': 98
+- '€49': None
+- '49': None
+- 'strošk': 76
+- 'ocen': 75
+- 'reviews': None
+- 'stars': None
+- 'rating': None
+- 'licensed': None
+- 'insured': None
+- 'guarantee': None
+- 'years': None
+
+## Forms
+- 0 form(s); visible fields per form: []
+
+## Structured data (JSON-LD)
+- types: ['Brand', 'ImageObject', 'Organization', 'PostalAddress', 'WebSite']
+- streetAddress: ['71-75 Shelton Street']
+- addressLocality: ['Ljubljana', 'London']
+
+## First images (weight from the server's Content-Length)
+- https://lynx-craft.com/assets/lynxcraft-logo-white.svg (word 0): 3 KB
+- https://lynx-craft.com/assets/home/selfbuild-foundation.webp (word 36): 200 KB
+- https://lynx-craft.com/assets/home/renovation-sl.webp (word 61): 168 KB
+- https://lynx-craft.com/assets/awards/uk-proptech-winner-2025.webp (word 164): 35 KB
+- https://lynx-craft.com/assets/awards/gzs-priznanje-2026.webp (word 164): 20 KB
+
+## Widgets that can cover the first screen
+- none detected in the HTML
