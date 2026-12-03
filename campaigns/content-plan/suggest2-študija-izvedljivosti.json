@@ -1,0 +1,18 @@
+{
+  "keyword": "študija izvedljivosti",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 2,
+  "suggestions": [
+    {
+      "suggestion": "študija izvedljivosti alternativnih sistemov za oskrbo z energijo",
+      "probe": "študija izvedljivosti",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "študija izvedljivosti projekta",
+      "probe": "študija izvedljivosti",
+      "probe_type": "base"
+    }
+  ]
+}

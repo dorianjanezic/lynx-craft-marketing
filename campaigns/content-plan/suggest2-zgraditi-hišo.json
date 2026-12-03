@@ -1,0 +1,13 @@
+{
+  "keyword": "zgraditi hišo",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 1,
+  "suggestions": [
+    {
+      "suggestion": "kako zgraditi hišo",
+      "probe": "zgraditi hišo",
+      "probe_type": "base"
+    }
+  ]
+}

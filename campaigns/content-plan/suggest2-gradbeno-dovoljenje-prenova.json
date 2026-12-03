@@ -1,0 +1,18 @@
+{
+  "keyword": "gradbeno dovoljenje prenova",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 2,
+  "suggestions": [
+    {
+      "suggestion": "prenova hiše gradbeno dovoljenje",
+      "probe": "gradbeno dovoljenje prenova h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova strehe gradbeno dovoljenje",
+      "probe": "gradbeno dovoljenje prenova s",
+      "probe_type": "alphabet"
+    }
+  ]
+}

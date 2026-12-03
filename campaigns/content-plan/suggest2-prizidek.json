@@ -1,0 +1,238 @@
+{
+  "keyword": "prizidek",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 46,
+  "suggestions": [
+    {
+      "suggestion": "arhitekt za prizidek",
+      "probe": "prizidek z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "dovoljenje za prizidek",
+      "probe": "prizidek z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "hišni prizidek",
+      "probe": "prizidek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "ideje za prizidek",
+      "probe": "prizidek z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "kaj je prizidek",
+      "probe": "prizidek j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "kako legalizirati prizidek",
+      "probe": "prizidek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "koliko stane prizidek",
+      "probe": "prizidek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lesen prizidek",
+      "probe": "prizidek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lesen prizidek k hiši",
+      "probe": "prizidek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "leseni prizidek",
+      "probe": "prizidek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "leseni prizidek k hiši",
+      "probe": "prizidek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "modularni prizidek",
+      "probe": "prizidek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "montažni prizidek",
+      "probe": "prizidek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "montažni prizidek k hiši",
+      "probe": "prizidek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "narodna galerija prizidek",
+      "probe": "prizidek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "načrt za prizidek k hiši",
+      "probe": "prizidek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "pomol prizidek",
+      "probe": "prizidek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek angleško",
+      "probe": "prizidek a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek brez gradbenega dovoljenja",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek cena",
+      "probe": "prizidek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek cena forum",
+      "probe": "prizidek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek forum",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek garaža",
+      "probe": "prizidek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek gradbeno dovoljenje",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek hiše",
+      "probe": "prizidek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek k hiši",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek k hiši cena",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek k hiši gradbeno dovoljenje",
+      "probe": "prizidek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek k hiši z ravno streho",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek k interni oddelek",
+      "probe": "prizidek i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek k obstoječi hiši",
+      "probe": "prizidek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek k stari hiši",
+      "probe": "prizidek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek na stebrih",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek oš prestranek",
+      "probe": "prizidek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek prevod",
+      "probe": "prizidek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek ravna streha",
+      "probe": "prizidek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek stopnišče",
+      "probe": "prizidek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek terasa",
+      "probe": "prizidek t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek vhod",
+      "probe": "prizidek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek z ravno streho",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek zd domžale",
+      "probe": "prizidek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek zd medvode",
+      "probe": "prizidek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prizidek zd trbovlje",
+      "probe": "prizidek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prizidek zdravstveni dom slovenj gradec",
+      "probe": "prizidek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "steklen prizidek",
+      "probe": "prizidek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "stekleni prizidek",
+      "probe": "prizidek s",
+      "probe_type": "alphabet"
+    }
+  ]
+}

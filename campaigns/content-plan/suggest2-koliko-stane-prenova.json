@@ -1,0 +1,38 @@
+{
+  "keyword": "koliko stane prenova",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 6,
+  "suggestions": [
+    {
+      "suggestion": "koliko stane prenova hiše",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "koliko stane prenova kopalnice",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "koliko stane prenova kopalnice forum",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "koliko stane prenova kuhinje",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "koliko stane prenova stanovanja",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "koliko stane prenova stare hiše",
+      "probe": "koliko stane prenova",
+      "probe_type": "base"
+    }
+  ]
+}

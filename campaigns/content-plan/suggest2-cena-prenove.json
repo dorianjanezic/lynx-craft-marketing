@@ -1,0 +1,68 @@
+{
+  "keyword": "cena prenove",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 12,
+  "suggestions": [
+    {
+      "suggestion": "cena prenove fasade",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove hiše",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove hiše forum",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove kopalnice",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove kopalnice forum",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove kuhinje",
+      "probe": "cena prenove k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "cena prenove stanovanja",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove stanovanja forum",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove stanovanja na m2",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove stare hiše",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "cena prenove strehe",
+      "probe": "cena prenove",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "okvirna cena prenove kopalnice",
+      "probe": "cena prenove k",
+      "probe_type": "alphabet"
+    }
+  ]
+}

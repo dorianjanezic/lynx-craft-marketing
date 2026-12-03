@@ -1,0 +1,13 @@
+{
+  "keyword": "ureditev mansarde",
+  "probes_run": 24,
+  "probes_failed": 0,
+  "unique_suggestions": 1,
+  "suggestions": [
+    {
+      "suggestion": "ureditev mansarde na podstrešju",
+      "probe": "ureditev mansarde",
+      "probe_type": "base"
+    }
+  ]
+}

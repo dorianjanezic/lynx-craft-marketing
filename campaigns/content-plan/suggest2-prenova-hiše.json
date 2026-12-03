@@ -1,0 +1,203 @@
+{
+  "keyword": "prenova hiše",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 39,
+  "suggestions": [
+    {
+      "suggestion": "celostna prenova hiše",
+      "probe": "prenova hiše c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "celovita prenova hiše",
+      "probe": "prenova hiše c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "energetska prenova hiše",
+      "probe": "prenova hiše e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova 100 let stare hiše",
+      "probe": "prenova hiše s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova 200 let stare hiše",
+      "probe": "prenova hiše s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova 40 let stare hiše",
+      "probe": "prenova hiše s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova bele hiše",
+      "probe": "prenova hiše b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše ambienti",
+      "probe": "prenova hiše a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše arhitekt",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše cena",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše forum",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše gradbeno dovoljenje",
+      "probe": "prenova hiše d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše iz 60 let",
+      "probe": "prenova hiše i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše iz 70 let",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše iz 80 let",
+      "probe": "prenova hiše i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše iz osemdesetih",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše iz sedemdesetih",
+      "probe": "prenova hiše i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše maribor",
+      "probe": "prenova hiše m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše murgle",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše na ključ",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše na ključ cena",
+      "probe": "prenova hiše c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše oddaja",
+      "probe": "prenova hiše o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova hiše prej potem",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše v murglah",
+      "probe": "prenova hiše",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova istrske hiše",
+      "probe": "prenova hiše i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kamnite hiše",
+      "probe": "prenova hiše k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kmečke hiše",
+      "probe": "prenova hiše k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kraške hiše",
+      "probe": "prenova hiše k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova medetažne hiše",
+      "probe": "prenova hiše m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova montažne hiše",
+      "probe": "prenova hiše m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova prešernove hiše",
+      "probe": "prenova hiše p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare hiše",
+      "probe": "prenova hiše s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare hiše cena",
+      "probe": "prenova hiše c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare hiše forum",
+      "probe": "prenova hiše f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare istrske hiše",
+      "probe": "prenova hiše i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare kamnite hiše",
+      "probe": "prenova hiše k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare kmečke hiše",
+      "probe": "prenova hiše k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova starejše hiše",
+      "probe": "prenova hiše s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova vrstne hiše",
+      "probe": "prenova hiše v",
+      "probe_type": "alphabet"
+    }
+  ]
+}

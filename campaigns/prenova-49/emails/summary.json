@@ -1,0 +1,43 @@
+{
+  "sequence_name": "Prenova €49 SI fast track",
+  "sequence_type": "sales",
+  "email_count": 4,
+  "created_date": "2026-12-04",
+  "created_by": "/email-sequences",
+  "campaign_ref": "./campaigns/prenova-49/",
+  "trigger": {
+    "event": "prenova interest / abandon / waitlist (choose before send)",
+    "source": "landing page https://lynx-craft.com/sl/prenova/",
+    "segment": "SI homeowners — prenova / prizidek"
+  },
+  "emails": [
+    {
+      "order": 1,
+      "filename": "01-deliver.md",
+      "day_offset": 0,
+      "job": "DELIVER",
+      "subject": "Preden porušite prvo steno"
+    },
+    {
+      "order": 2,
+      "filename": "02-value.md",
+      "day_offset": 1,
+      "job": "VALUE",
+      "subject": "Zakaj €/m² pri prenovi zavaja"
+    },
+    {
+      "order": 3,
+      "filename": "03-bridge.md",
+      "day_offset": 3,
+      "job": "BRIDGE",
+      "subject": "Kaj dobite za 49 € (in česa ne)"
+    },
+    {
+      "order": 4,
+      "filename": "04-pitch.md",
+      "day_offset": 5,
+      "job": "DIRECT_PITCH",
+      "subject": "49 € za oceno po postavkah"
+    }
+  ]
+}

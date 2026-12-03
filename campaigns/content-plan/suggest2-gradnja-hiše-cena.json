@@ -1,0 +1,48 @@
+{
+  "keyword": "gradnja hiše cena",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 8,
+  "suggestions": [
+    {
+      "suggestion": "gradnja hiše cena 2025",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja hiše cena forum",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja hiše cena na m2",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja hiše do 3 faze cena",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja hiše na ključ cena",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja lesene hiše cena",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja montažne hiše cena",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "gradnja zidane hiše cena",
+      "probe": "gradnja hiše cena",
+      "probe_type": "base"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "keyword": "prenova hiše cena",
+  "probes_run": 24,
+  "probes_failed": 0,
+  "unique_suggestions": 2,
+  "suggestions": [
+    {
+      "suggestion": "prenova hiše na ključ cena",
+      "probe": "prenova hiše cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova stare hiše cena",
+      "probe": "prenova hiše cena",
+      "probe_type": "base"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ Marketing workspace for [LynxCraft](https://lynx-craft.com/sl/) — powered by [
 - Keep durable brand memory under `brand/`
 - Hold the standing brief in `MARKETING.md`
 - Run marketing skills locally against that memory
-- Store campaign drafts under `campaigns/` when work starts (none yet)
+- Store campaign drafts under `campaigns/` (audits + prenova-49 drafts)
 
 ## Install / refresh skills
 
@@ -34,7 +34,7 @@ This repo was seeded with that command (`skills-lock.json` pins the skill source
 | `brand/` | Voice, positioning, audience, VOC, competitors, keywords, assets |
 | `.agents/skills/` | Installed boring-marketing-skills pack |
 | `skills-lock.json` | Lockfile for skill versions |
-| `campaigns/` | Dated draft deliverables (created when campaigns start) |
+| `campaigns/` | Dated draft deliverables (audits, keyword notes, prenova-49) |
 
 ## License
 

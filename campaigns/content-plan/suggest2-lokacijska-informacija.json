@@ -1,0 +1,888 @@
+{
+  "keyword": "lokacijska informacija",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 176,
+  "suggestions": [
+    {
+      "suggestion": "e lokacijska informacija",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ajdovščina",
+      "probe": "lokacijska informacija a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ali potrdilo o namenski rabi",
+      "probe": "lokacijska informacija a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ankaran",
+      "probe": "lokacijska informacija a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija biograd na moru",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija bjelovar",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija bled",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija bohinj",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija bovec",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija brezovica",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija brežice",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija buje",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija celje",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija cena",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija cerknica",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija cijena",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija crikvenica",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija darilna pogodba",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija delnice",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija dol pri ljubljani",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija dolenjske toplice",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija domžale",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija dubrovnik",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija duga resa",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija dugo selo",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija e gradani",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija e građani",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija e građanin",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija edozvola",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija euprava",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija formular",
+      "probe": "lokacijska informacija f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija forum",
+      "probe": "lokacijska informacija f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija gdje izvaditi",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija gorenja vas poljane",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija gornja radgona",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija gospić",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grad krk",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grad pula",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grad rijeka",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grad zadar",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grad zagreb",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija grosuplje",
+      "probe": "lokacijska informacija g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija hoče",
+      "probe": "lokacijska informacija h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija hr",
+      "probe": "lokacijska informacija h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija hrvatska",
+      "probe": "lokacijska informacija h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija hrvaška",
+      "probe": "lokacijska informacija h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija idrija",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ig",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ilirska bistrica",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ispu",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija istarska županija",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija istra",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija izdavanje",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija izola",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija jastrebarsko",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija je",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija jesenice",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija kaj je to",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija kamnik",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija koliko se ceka",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija koliko časa",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija komen",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija komenda",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija koper",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija kočevje",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija kranj",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija krško",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija labin",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija lenart",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija lendava",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija litija",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ličko senjska županija",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ljubljana",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija logatec",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija majšperk",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija maribor",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija medvode",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija mestna občina koper",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija mestna občina ljubljana",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija mirna peč",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija moc",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija mol",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija mom",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija murska sobota",
+      "probe": "lokacijska informacija m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija na hrvaškem",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija naklo",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija naročilo",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija nova gorica",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija novi vinodolski",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija novi zagreb",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija novo mesto",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija obrazec",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina ajdovščina",
+      "probe": "lokacijska informacija a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina celje",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina cerknica",
+      "probe": "lokacijska informacija c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina domžale",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina dravograd",
+      "probe": "lokacijska informacija d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina idrija",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina ig",
+      "probe": "lokacijska informacija i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina jesenice",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina koper",
+      "probe": "lokacijska informacija k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina krško",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina ljubljana",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina logatec",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina maribor",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina medvode",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina nova gorica",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina novo mesto",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina piran",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija občina trebnje",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija opatija",
+      "probe": "lokacijska informacija o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija parcele",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija piran",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija pivka",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija postojna",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija pravilnik",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija pri prodaji nepremičnine",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija pridobitev",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija primer",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija primjer",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ptuj",
+      "probe": "lokacijska informacija p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija radovljica",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija razširjena",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija reddit",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ribnica",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija rijeka",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija rok",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija rok za izdajo",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija rok za izdavanje",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija rovinj",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija ruše",
+      "probe": "lokacijska informacija r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija samobor",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija selnica ob dravi",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija sevnica",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija sežana",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija slovenija",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija slovenj gradec",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija slovenska bistrica",
+      "probe": "lokacijska informacija b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija split",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija splitsko dalmatinska županija",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija starše",
+      "probe": "lokacijska informacija s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija taksa",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija tolmin",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija trajanje",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija trbovlje",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija trebnje",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija trogir",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija trzin",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija tržič",
+      "probe": "lokacijska informacija t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija umag",
+      "probe": "lokacijska informacija u",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija upravna enota",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija upravna pristojba",
+      "probe": "lokacijska informacija u",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija velenje",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija veljavnost",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vipava",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vloga",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija vloga koper",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vloga ljubljana",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vloga ptuj",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vodice",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vojnik",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija vrhnika",
+      "probe": "lokacijska informacija v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija z razširjenimi podatki",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za enostavni objekt",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za gradnjo",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za gradnjo objektov",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za kmetijsko zemljišče",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za nadstrešek",
+      "probe": "lokacijska informacija n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za parcelo",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za prodajo nepremičnine",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija za promet z nepremičninami",
+      "probe": "lokacijska informacija",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "lokacijska informacija za stanovanje",
+      "probe": "lokacijska informacija z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija zahtjev e građani",
+      "probe": "lokacijska informacija e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija zakon o prostornom uređenju",
+      "probe": "lokacijska informacija u",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija škofja loka",
+      "probe": "lokacijska informacija l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "lokacijska informacija šmarje pri jelšah",
+      "probe": "lokacijska informacija j",
+      "probe_type": "alphabet"
+    }
+  ]
+}

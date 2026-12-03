@@ -1,0 +1,628 @@
+{
+  "keyword": "komunalni prispevek",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 124,
+  "suggestions": [
+    {
+      "suggestion": "komunalni prispevek ajdovščina",
+      "probe": "komunalni prispevek a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek bled",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek braslovče",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek brezovica",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek brežice",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek celje",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek cena",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek cerknica",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek destrnik",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek dol pri ljubljani",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek dolenjske toplice",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek domžale",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek duplek",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek forum",
+      "probe": "komunalni prispevek f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek gornja radgona",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek gradbeno dovoljenje",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek grosuplje",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek hoče slivnica",
+      "probe": "komunalni prispevek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek hrvaška",
+      "probe": "komunalni prispevek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek idrija",
+      "probe": "komunalni prispevek i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ilirska bistrica",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ivančna gorica",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek izola",
+      "probe": "komunalni prispevek i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek izračun",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek jesenice",
+      "probe": "komunalni prispevek j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kalkulator",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kamnik",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek knjiženje",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek koper",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek koper cena",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kočevje",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kranj",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kranj cena",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek kranjska gora",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek krško",
+      "probe": "komunalni prispevek k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek lenart",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek lendava",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek litija",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ljubljana",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek ljubljana cena",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ljubljana izračun",
+      "probe": "komunalni prispevek i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ljutomer",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek logatec",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek maribor",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek medvode",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek mirna",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek mirna peč",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek mlada družina",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek mol",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek mom",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek moravske toplice",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek moravče",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek murska sobota",
+      "probe": "komunalni prispevek m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek na obroke",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek na osebo",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek nadomestna gradnja",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek nezahtevni objekt",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek nova gorica",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek novo mesto",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina ajdovščina",
+      "probe": "komunalni prispevek a",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina brda",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina brezovica",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina brežice",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina celje",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina domžale",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina hoče slivnica",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina ig",
+      "probe": "komunalni prispevek i",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina koper",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina lukovica",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina maribor",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina ptuj",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina radovljica",
+      "probe": "komunalni prispevek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina trebnje",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina vojnik",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek občina šentjur",
+      "probe": "komunalni prispevek o",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek pesnica",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek plačilo",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek po občinah",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek polzela",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek postojna",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek prebold",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ptuj",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek radenci",
+      "probe": "komunalni prispevek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek radovljica",
+      "probe": "komunalni prispevek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek rače fram",
+      "probe": "komunalni prispevek f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ribnica",
+      "probe": "komunalni prispevek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek ruše",
+      "probe": "komunalni prispevek r",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek sevnica",
+      "probe": "komunalni prispevek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek sežana",
+      "probe": "komunalni prispevek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek slovenj gradec",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek slovenska bistrica",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek slovenska bistrica cena",
+      "probe": "komunalni prispevek b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek slovenske konjice",
+      "probe": "komunalni prispevek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek starše",
+      "probe": "komunalni prispevek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek straža",
+      "probe": "komunalni prispevek s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek trbovlje",
+      "probe": "komunalni prispevek t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek trebnje",
+      "probe": "komunalni prispevek t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek tržič",
+      "probe": "komunalni prispevek t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek v ljubljani",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek velenje",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek velike lašče",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek vipava",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek višina",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek vloga",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek vodice",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek vojnik",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek vrhnika",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za enostavni objekt",
+      "probe": "komunalni prispevek e",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za garažo",
+      "probe": "komunalni prispevek g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za kanalizacijo",
+      "probe": "komunalni prispevek z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za mlade družine",
+      "probe": "komunalni prispevek d",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za nadstrešek",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za nadstrešnico",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za nezahtevne objekte",
+      "probe": "komunalni prispevek",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "komunalni prispevek za nezahtevni objekt cena",
+      "probe": "komunalni prispevek c",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za novogradnjo",
+      "probe": "komunalni prispevek n",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za priklop na kanalizacijo",
+      "probe": "komunalni prispevek p",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za staro hišo",
+      "probe": "komunalni prispevek h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek za vodovod",
+      "probe": "komunalni prispevek v",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek zakon",
+      "probe": "komunalni prispevek z",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek škofja loka",
+      "probe": "komunalni prispevek l",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek šmarje pri jelšah",
+      "probe": "komunalni prispevek j",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "komunalni prispevek šmarješke toplice",
+      "probe": "komunalni prispevek t",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "uredba komunalni prispevek",
+      "probe": "komunalni prispevek u",
+      "probe_type": "alphabet"
+    }
+  ]
+}

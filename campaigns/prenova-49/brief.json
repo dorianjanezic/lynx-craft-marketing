@@ -1,0 +1,50 @@
+{
+  "campaign_name": "Prenova €49 SI — Campaign 1",
+  "slug": "prenova-49",
+  "goal": "Convert SI homeowners planning prenova/prizidek into Lynx Prenova €49 purchases within 30 days (drafts only; no publish/spend).",
+  "created_date": "2026-12-04",
+  "status": "planning",
+  "angle_used": {
+    "name": "Know the real cost before the first wall comes down",
+    "description": "Risk reversal + specificity for renovators: itemised cost ranges for the existing house vs planned changes before demolition. Tool proposes; licensed professionals sign.",
+    "positioning_ref": "./brand/positioning.md"
+  },
+  "audience_segment": {
+    "name": "Prenova / prizidek homeowner (SI)",
+    "description": "Owns a house in Slovenia; planning kitchen/bath/loft/facade/extension; needs a real cost picture before calling builders.",
+    "audience_ref": "./brand/audience.md"
+  },
+  "timeline": {
+    "start_date": "2026-12-04",
+    "end_date": "2027-01-03"
+  },
+  "channels": ["landing-page", "email", "seo", "linkedin", "paid-social", "paid-search"],
+  "assets": [
+    {
+      "type": "landing-page",
+      "name": "Prenova landing copy SL",
+      "path": "./campaigns/prenova-49/copy/landing-sl.md",
+      "status": "draft",
+      "created_date": "2026-12-04"
+    },
+    {
+      "type": "email-sequence",
+      "name": "Prenova 4-email fast track",
+      "path": "./campaigns/prenova-49/emails/",
+      "status": "draft",
+      "created_date": "2026-12-04"
+    },
+    {
+      "type": "ad-copy",
+      "name": "Prenova ad matrix + platform briefs",
+      "path": "./campaigns/prenova-49/ads.md",
+      "status": "draft",
+      "created_date": "2026-12-04",
+      "notes": "Budget ceiling €0 until user sets spend; briefs only."
+    }
+  ],
+  "voice_profile_ref": "./brand/voice-profile.md",
+  "positioning_ref": "./brand/positioning.md",
+  "voice_notes": "SI Slovenian first. Professional-plain. Ranges not slogans. Always estimate ≠ quote. Never claim Lynx builds or replaces the architect.",
+  "created_by": "/direct-response-copy + /landing-page + /email-sequences + /paid-ads"
+}

@@ -11,9 +11,11 @@
 | brand/audience.md | Foundation | 2026-12-03 | — | live | |
 | brand/voc.md | Foundation | 2026-12-03 | — | live | Verbatim bank |
 | brand/competitors.md | Foundation | 2026-12-03 | — | live | SI + UK watchlist |
-| brand/keyword-plan.md | Stub | 2026-12-03 | — | draft | Needs /keyword-research |
+| brand/keyword-plan.md | Keyword plan | 2026-12-04 | — | live | /keyword-research; volumes unavailable |
 | brand/preferences.md | Preferences | 2026-12-03 | — | live | |
 | brand/stack.md | Stack | 2026-12-03 | — | live | goal: leads |
 | brand/learnings.md | Learnings | 2026-12-03 | — | empty | Awaiting performance data |
 | campaigns/site-audit-lynx-craft-com-2026-12-03/ | Site audit | 2026-12-03 | foundation | draft | 80-page crawl; CWV not checked |
 | campaigns/first-screen-check-2026-12-03/ | First screen | 2026-12-03 | foundation | draft | SL home + prenova + novogradnja |
+| campaigns/prenova-49/ | Campaign 1 funnel | 2026-12-04 | prenova-49 | draft | Landing+email+ads briefs; no publish |
+| campaigns/content-plan/notes.md | KR notes | 2026-12-04 | content-plan | draft | Autocomplete packs |

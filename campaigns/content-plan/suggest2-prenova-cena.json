@@ -1,0 +1,108 @@
+{
+  "keyword": "prenova cena",
+  "probes_run": 30,
+  "probes_failed": 0,
+  "unique_suggestions": 20,
+  "suggestions": [
+    {
+      "suggestion": "cena prenova kopalnice",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova elektroinštalacij cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova fasade cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova hiše na ključ cena",
+      "probe": "prenova cena k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kopalnice cena",
+      "probe": "prenova cena k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kopalnice cena forum",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova kopalnice na ključ cena",
+      "probe": "prenova cena k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova kuhinje cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova mansarde cena",
+      "probe": "prenova cena m",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova parketa cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova sedežne garniture cena",
+      "probe": "prenova cena g",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova spletne strani cena",
+      "probe": "prenova cena s",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stanovanja cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova stanovanja cena forum",
+      "probe": "prenova cena f",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stanovanja cena na m2",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    },
+    {
+      "suggestion": "prenova stanovanja na ključ cena",
+      "probe": "prenova cena k",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stanovanja v bloku cena",
+      "probe": "prenova cena b",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova stare hiše cena",
+      "probe": "prenova cena h",
+      "probe_type": "alphabet"
+    },
+    {
+      "suggestion": "prenova strehe cena",
+      "probe": "prenova cena",
+      "probe_type": "base"
+    }
+  ]
+}

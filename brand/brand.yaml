@@ -7,7 +7,7 @@ brand:
   url: https://lynx-craft.com/sl/
   url_en: https://lynx-craft.com/
   created: 2026-12-03
-  updated: 2026-12-03
+  updated: 2026-12-04
   category: proptech / self-build & renovation copilot
   depth: deep
   markets: [Slovenia, Croatia, England]
@@ -39,10 +39,10 @@ files:
   audience.md: { updated: 2026-12-03, owner: audience-research }
   voc.md: { updated: 2026-12-03, owner: audience-research }
   competitors.md: { updated: 2026-12-03, owner: competitive-intel }
-  keyword-plan.md: { updated: 2026-12-03, owner: start-here }
+  keyword-plan.md: { updated: 2026-12-04, owner: keyword-research }
   preferences.md: { updated: 2026-12-03, owner: start-here }
   stack.md: { updated: 2026-12-03, owner: start-here }
   assets.md: { updated: 2026-12-03, owner: start-here }
   learnings.md: { updated: 2026-12-03, owner: performance-review }
 
-campaigns: []
+campaigns: [prenova-49]
