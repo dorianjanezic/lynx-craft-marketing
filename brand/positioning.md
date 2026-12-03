@@ -1,56 +1,56 @@
 # Positioning
-Last updated: 2026-12-03 by /positioning-angles · Depth: deep · Data: LIVE (Lynx site + SI/UK category scan)
+Last updated: 2026-12-04 by focus shift (novogradnja Meta regs) · Depth: deep · Data: LIVE (Lynx site + prior SI/UK category scan)
 
 ## Chosen Angle
-Angle: **Know the real cost before the first wall comes down** (Risk reversal + Specificity for renovators)  
-Segment or moment: Slovenian (then UK) homeowners planning **prenova / prizidek** — already own the house; deciding scope before calling builders  
-Statement: Before you demolish anything, see what stays, what goes, and what it costs — line by line, as ranges.  
-Offer: **Lynx Prenova** — one-off **€49** (SI; VAT in) for up to **3** renovation/extension projects; itemised feasibility estimate, timeline, permit/static flags, before/after plans; money-back if Lynx cannot produce an estimate (14 days). UK page lists **£79** one-off — keep market prices exact in market copy.  
-Guarantee: "100-odstotna garancija vračila denarja" / "100% money-back guarantee" if Lynx cannot produce an estimate — not a change-of-mind refund after use (site FAQ).  
-Mechanism: **Compare two states of the house** — existing vs planned, postavka za postavko / line by line (demolish, new, waste, planning, structural flag). From a step the product does today.  
-Psychology: Fear that true cost appears only after walls are open; desire for control before committing.  
-Headline direction (SL): "Izvedite, koliko bo stala prenova, še preden porušite prvo steno"  
-Headline direction (EN): "Extending or renovating? Know the cost up front"  
-Best for: Paid + SEO + landing for Prenova; email welcome after purchase  
-Facts it rests on: €49 / ≤3 projects / Stripe (https://lynx-craft.com/sl/prenova/); £79 UK (https://lynx-craft.com/renovation/); estimate ≠ contractor quote; money-back if estimate impossible  
-Not yet true (keep out of copy): "Never overspend on renovation" | needs: product outcome data + owner sign-off; single pan-EU price | needs: pricing policy (SI €49 vs UK £79)
+Angle: **Developer power for self-builders** (Control + Specificity for novogradnja)  
+Segment or moment: Slovenian **plot owners / plot buyers** running a one-house build — fear of going in blind on cost, permits, and contractors  
+Statement: Get the same control professional developers have — feasibility on a real parcel, itemised investment, then architect and execution in one copilot.  
+Offer: **Lynx Kopilot — Novogradnja** — free registration & start; path študija izvedljivosti → Lynx arhitekt → izvedba; primary KPI = **complete registration** (not Prenova purchase).  
+Guarantee: Free to register/start (on-site close: “Registracija in začetek sta brezplačna”). Prenova money-back applies only to that module.  
+Mechanism: **Plot-accurate feasibility first**, then architect + contractor coordination in one interface — not a single €/m² guess.  
+Psychology: Fear of not knowing what you don’t know; desire for “občutek nadzora”; overrun/delay anxiety (site: ~80% over budget / ~30% late).  
+Headline direction (SL): "Moč razvijalcev, prinešena samograditeljem" / "Ali lahko tukaj gradim — in koliko me bo stalo?"  
+Headline direction (EN): "Developer-grade control for one-house builders"  
+Best for: Meta ads + `/sl/novogradnja/` + app registration; SEO self-build intents  
+Facts it rests on: Live page https://lynx-craft.com/sl/novogradnja/; CTA → https://app.lynx-craft.com/; free registration claim on close CTA; named SI projects/testimonials; tool proposes / profession signs  
+Not yet true (keep out of copy): Guaranteed under-budget builds | needs: outcome data + owner sign-off; inventing CompleteRegistration volume | needs: product analytics
+
+## Archived angle (secondary — Prenova wedge)
+Angle: **Know the real cost before the first wall comes down**  
+Offer: Lynx Prenova €49 SI / £79 UK — drafts in `campaigns/prenova-49/` (**archived**, not deleted). Reactivate only if user re-prioritizes.
 
 ## Market Assessment
-Category: Self-build & renovation planning / feasibility software (PropTech), not a builder  
-Market read: Buyers have heard “upfront pricing” and €/m² averages; belief needs itemised ranges, planning checks, and a clear “not a quote” frame. Category is Stage 3 on cost claims.  
-Primary alternative: Call 2–3 contractors and compare vague quotes; DIY spreadsheet; bank/builder calculators; do nothing until forced  
-Top complaint in the market: True costs appear after walls open / books say one thing, bank another — mirrored on Lynx pages and Ambienti interview (hidden costs, parcel bought on feeling)  
-AI consensus: Assistants describe “digital tools for self-builders” and name Lynx among SI tools (Delo in Dom 2026) — still weak on renovation-module specificity; opportunity to own “itemised renovation estimate SI/UK”
+Category: Self-build planning / feasibility software (PropTech), not a builder  
+Market read: Buyers distrust €/m² averages; belief needs parcel-specific feasibility, timelines, and a clear “not a quote / not replacing architect” frame.  
+Primary alternative: Call architects/contractors ad hoc; DIY spreadsheet; do nothing until plot is bought on feeling  
+Top complaint: Hidden costs, delays, fragmented responsibility — mirrored on novogradnja page + Ambienti interview  
+AI consensus: Assistants name Lynx among SI digital tools; opportunity to own “complete self-build registration → feasibility” in Meta + SEO
 
-## Competitive Landscape (as of 2026-12-03)
-Saturated: €/m² or m² calculators; “free estimate”; generic AI design hype; family-owned contractor trust strips  
-Contested: Project notebooks / cost trackers (Glog.si); informative renovation calculators (Konstrukt-AI, NLB, DomGorod); UK extension calculators (Homebuilding, BuildCost UK, FairBuildCost)  
-White space: Plot-accurate + house-state comparison + vetted partner path in one copilot; money-back if estimate cannot be produced; municipal/permit SEO depth already built by Lynx  
-Data: LIVE (Lynx SL/EN pages, Glog, Konstrukt-AI, NLB, DomGorod, Homebuilding, BuildCost UK, FairBuildCost, Ambienti, Delo in Dom) — no Meta Ad Library pulls this run
+## Competitive Landscape (as of 2026-12-03; still valid)
+Saturated: €/m² calculators; “free estimate”; generic AI design hype  
+Contested: Project notebooks / cost trackers; bank calculators  
+White space: Plot-accurate + vetted partner path + municipal SEO depth in one copilot  
+Data: LIVE prior pass — no Meta Ad Library pull this run
 
 ## VoC Language Bank
 - PAIN: "Na začetku me je najbolj skrbelo, česa vsega sploh ne vem." (https://lynx-craft.com/sl/novogradnja/)  
-- PAIN: "Pravi stroški se pokažejo šele, ko so stene že odprte" (https://lynx-craft.com/sl/prenova/)  
-- DESIRE: "občutek nadzora nad projektom" (https://lynx-craft.com/sl/novogradnja/)  
-- DESIRE: "Know the cost up front" (https://lynx-craft.com/renovation/)  
-- OBJECTION: Estimate vs quote — site answers: planning estimate, not builder quote  
-- OBJECTION: "Zasnova, ki jo naredi AI, ne bo izvedljiva." — answered: professional signs (https://lynx-craft.com/sl/kako-deluje/)
+- PAIN: "bal sem se gradnje lastnega doma" (Rok Snoj, same page)  
+- DESIRE: "občutek nadzora nad projektom"  
+- DESIRE: App shell: "Ali lahko tukaj gradim? In koliko me bo stalo?"  
+- OBJECTION: AI designs aren’t buildable — answered: professional signs  
+- OBJECTION: Estimate vs quote — planning estimate, not builder quote
 
 ## Angles Explored
-### Know the cost before the first wall (selected)
-- Statement: Itemised ranges before demolition  
-- Headline: Koliko bo stalo, preden porušite prvo steno  
-- Offer: €49 Prenova module  
-
-### Developer power for self-builders (runner-up — novogradnja)
+### Developer power for self-builders (selected — primary 2026-12-04)
 - Statement: Professional investor control for one-house builders  
-- When it wins: Plot owners / full journey, not €49 wedge  
 - Headline: Moč razvijalcev, prinešena samograditeljem  
+- Offer: Free registration → Kopilot novogradnja  
 
 ### Not €/m² — the whole investment (runner-up)
-- Statement: 100+ cost factors, not one average  
-- When it wins: Novogradnja feasibility content & ads  
+- When it wins: Feasibility content & ads emphasizing full cost stack  
 
-### Tool proposes, profession signs (trust / AI objection)
-- Statement: Copilot proposes; architect signs  
-- When it wins: AI-skeptical buyers, PR, LinkedIn
+### Fear of the unknown / control (runner-up — strong VOC)
+- When it wins: Problem-aware Meta hooks (H2/H3)  
+
+### Know the cost before the first wall (archived — Prenova)
+- Offer: €49 Prenova module — secondary archive

@@ -17,5 +17,6 @@
 | brand/learnings.md | Learnings | 2026-12-03 | — | empty | Awaiting performance data |
 | campaigns/site-audit-lynx-craft-com-2026-12-03/ | Site audit | 2026-12-03 | foundation | draft | 80-page crawl; CWV not checked |
 | campaigns/first-screen-check-2026-12-03/ | First screen | 2026-12-03 | foundation | draft | SL home + prenova + novogradnja |
-| campaigns/prenova-49/ | Campaign 1 funnel | 2026-12-04 | prenova-49 | draft | Landing+email+ads briefs; no publish |
+| campaigns/prenova-49/ | Campaign funnel | 2026-12-04 | prenova-49 | archived draft | Retained; not primary |
+| campaigns/novogradnja-meta-regs/ | Meta regs pack | 2026-12-04 | novogradnja-meta-regs | draft | CompleteRegistration; €0 spend |
 | campaigns/content-plan/notes.md | KR notes | 2026-12-04 | content-plan | draft | Autocomplete packs |

@@ -1,0 +1,25 @@
+{
+  "campaign": "novogradnja-meta-regs",
+  "created": "2026-12-04",
+  "angle": "developer_power_for_self_builders",
+  "destination": "https://lynx-craft.com/sl/novogradnja/",
+  "spend_authorized_eur": 0,
+  "test_plan": "Round 1: one SI prospecting ad set; four static hooks H1-H4; two video concepts briefed. Creative-as-targeting. Kill/scale only after ~2x target CPA spend per cell and ≥3 days data. No launch until budget + CompleteRegistration defined.",
+  "hooks": {
+    "H1": { "type": "direct", "sl": "Registracija je brezplačna. Kopilot od parcele do ključev." },
+    "H2": { "type": "question", "sl": "Ali lahko tukaj gradim — in koliko me bo stalo?" },
+    "H3": { "type": "proof", "sl": "80 % projektov preseže proračun. Samograditelji ne grejo več na slepo." },
+    "H4": { "type": "contrarian", "sl": "Ne še ena cena na m². Moč razvijalcev za eno hišo." }
+  },
+  "cells": {
+    "MA-H1-A": { "hook": "H1", "format": "static", "status": "copy-ready" },
+    "MA-H2-A": { "hook": "H2", "format": "static", "status": "copy-ready" },
+    "MA-H3-A": { "hook": "H3", "format": "static", "status": "copy-ready" },
+    "MA-H4-A": { "hook": "H4", "format": "static", "status": "copy-ready" },
+    "MA-H2-B": { "hook": "H2", "format": "video", "status": "creative-briefed" },
+    "MA-H3-B": { "hook": "H3", "format": "video", "status": "creative-briefed" },
+    "MA-H1-B": { "hook": "H1", "format": "video", "status": "planned" },
+    "MA-H4-B": { "hook": "H4", "format": "video", "status": "planned" },
+    "MA-H1-C": { "hook": "H1", "format": "carousel", "status": "planned" }
+  }
+}

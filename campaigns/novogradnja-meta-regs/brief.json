@@ -1,0 +1,15 @@
+{
+  "slug": "novogradnja-meta-regs",
+  "status": "draft",
+  "created": "2026-12-04",
+  "objective": "complete_registration",
+  "market": "SI",
+  "language": "sl",
+  "destination": "https://lynx-craft.com/sl/novogradnja/",
+  "app": "https://app.lynx-craft.com/",
+  "spend_authorized_eur": 0,
+  "suggested_daily_ceiling_eur_pending_approval": 40,
+  "do_not_launch": true,
+  "primary_angle": "developer_power_for_self_builders",
+  "archived_related": ["prenova-49"]
+}

@@ -10,13 +10,15 @@ brand:
   updated: 2026-12-04
   category: proptech / self-build & renovation copilot
   depth: deep
+  primary_path: novogradnja
+  primary_kpi: complete_registration
   markets: [Slovenia, Croatia, England]
   languages_primary: [sl, en]
   languages_secondary: [hr]
   languages_frozen: [de, fr, pl, sr]
   services:
-    - novogradnja / self-build (feasibility → architect → execution)
-    - prenova / renovation & extension feasibility module (€49 SI one-time; £79 UK one-time on EN renovation page)
+    - novogradnja / self-build (feasibility → architect → execution) — PRIMARY
+    - prenova / renovation & extension feasibility module (€49 SI one-time; £79 UK one-time on EN renovation page) — archived drafts
   entities:
     - Lynxcraft d.o.o., Šmartinska 130, 1000 Ljubljana
     - Lynxcraft Group Ltd, Covent Garden, London
@@ -35,14 +37,14 @@ brand:
 
 files:
   voice-profile.md: { updated: 2026-12-03, owner: brand-voice }
-  positioning.md: { updated: 2026-12-03, owner: positioning-angles }
-  audience.md: { updated: 2026-12-03, owner: audience-research }
+  positioning.md: { updated: 2026-12-04, owner: focus-shift-novogradnja }
+  audience.md: { updated: 2026-12-04, owner: focus-shift-novogradnja }
   voc.md: { updated: 2026-12-03, owner: audience-research }
   competitors.md: { updated: 2026-12-03, owner: competitive-intel }
   keyword-plan.md: { updated: 2026-12-04, owner: keyword-research }
-  preferences.md: { updated: 2026-12-03, owner: start-here }
-  stack.md: { updated: 2026-12-03, owner: start-here }
-  assets.md: { updated: 2026-12-03, owner: start-here }
+  preferences.md: { updated: 2026-12-04, owner: focus-shift-novogradnja }
+  stack.md: { updated: 2026-12-04, owner: focus-shift-novogradnja }
+  assets.md: { updated: 2026-12-04, owner: focus-shift-novogradnja }
   learnings.md: { updated: 2026-12-03, owner: performance-review }
 
-campaigns: [prenova-49]
+campaigns: [novogradnja-meta-regs, prenova-49]

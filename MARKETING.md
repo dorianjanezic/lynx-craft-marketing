@@ -1,34 +1,34 @@
 # MARKETING.md — LynxCraft
 
-Standing brief for every marketing skill. Keep under ~60 lines. Edited 2026-12-03 after `/start-here` deep foundation.
+Standing brief for every marketing skill. Keep under ~60 lines. Edited 2026-12-04 — primary focus shifted to novogradnja complete registration.
 
 ## Goal
-**leads** — Slovenian conversions on **Lynx Prenova (€49)** in the next 30 days.  
-Secondary: SEO compounding for novogradnja + municipal intents; EN/UK mirror after SI proof.
+**leads** — Slovenian **complete registrations** for **Lynx Kopilot / Novogradnja** (self-build path) via Meta ads drafts → `/sl/novogradnja/` → `app.lynx-craft.com` onboarding.  
+Secondary: SEO compounding; Prenova €49 retained as archived draft funnel (not deleted); EN/UK mirror after SI proof.
 
 ## Offer (primary)
-**Prenova / prizidek module** — one-off €49 (SI, VAT in), ≤3 projects; itemised cost ranges, timeline, permit/static flags, before/after plans; money-back if Lynx cannot produce an estimate.  
-UK page price is **£79** — never mix currencies in market copy.  
-Secondary offer: **Novogradnja** plot-to-keys copilot (feasibility → Lynx architect → execution).
+**Novogradnja / self-build Kopilot** — free registration & start (on-site: “Registracija in začetek sta brezplačna”). Path: študija izvedljivosti → Lynx arhitekt → izvedba; plot-to-keys control for private investors.  
+Secondary / archived: **Prenova €49** SI module (see `campaigns/prenova-49/` — drafts kept, not primary). UK renovation page remains **£79** — never mix currencies.
 
 ## Audience (one line)
-Homeowners who already have a house and need a real cost picture before builders; secondary: plot-owning self-builders who want developer-grade control.
+Plot-owning / plot-buying Slovenian self-builders (zasebni investitorji) who fear blind overruns and want developer-grade control before (and during) build.
 
 ## Angle
-Know the real cost before the first wall comes down — line-by-line ranges, not €/m² theatre. Tool proposes; licensed professionals sign.
+**Moč profesionalnih razvijalcev, prinešena samograditeljem** — know whether you can build, what it costs, and keep control from parcel to keys. Tool proposes; licensed professionals sign.
 
 ## Constraints
 - Drafts only until human approval; never publish, send, schedule, or spend from agents.
-- No invented metrics, savings %, or review counts.
+- No invented metrics, savings %, or review counts (use only on-site claims: ~80% over budget / ~30% late).
 - Slovenian first for SI; English accurate for UK; HR later; freeze DE/FR/PL/SR push.
 - Always say estimate ≠ contractor quote; Lynx is not the builder and does not replace the architect.
-- Writable GitHub repo for automation: **https://github.com/dorianjanezic/lynx-craft-marketing** (drafts only).
+- Writable GitHub repo: **https://github.com/dorianjanezic/lynx-craft-marketing**.
 
 ## Channels (pending confirmation)
-Draft for SEO, on-site, email, LinkedIn. Paid Meta/Google = briefs only until budget set (default ceiling €0).
+Paid **Meta** = campaign pack under `campaigns/novogradnja-meta-regs/` — **€0 spend / do not launch** until budget + CompleteRegistration definition approved. Also draft SEO, on-site, LinkedIn.
 
 ## Do not
 - Thin more pSEO town pages before a quality pass on existing clusters  
 - Fork boring-marketing-skills unless maintaining private custom skills  
 - Post, launch ads, or push ESP without explicit human go-live  
-- Claim pan-market single pricing (€49 ≠ £79)
+- Optimize Meta for PageView / soft clicks when the KPI is **complete registration**  
+- Claim pan-market single pricing (€49 ≠ £79) when Prenova is mentioned
